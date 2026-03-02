@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Sensitive / generated data
+guiConfigs/guiNDB.db
+guiConfigs/*.db-shm
+guiConfigs/*.db-wal
+output/
+records/
+result/*.csv
+cfst/result.csv
+cfst/*.zip
+cfst/
